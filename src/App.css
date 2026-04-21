@@ -1,0 +1,28 @@
+.App{
+  text-align: center;
+}
+
+.search-bar{
+  width: 500px;
+  padding: 5px;
+}
+
+.results-container{
+  width: 500px;
+  margin: auto;
+  border: 1px solid black;
+  padding: 5px;
+  max-height: 500px;
+  overflow-y: scroll;
+}
+
+.result{
+  display: block;
+  text-align: left;
+  padding: 3px;
+}
+
+.result:hover{
+  background-color: beige;
+  cursor: pointer;
+}
